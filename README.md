@@ -15,7 +15,7 @@
 <h2>Languages & Technologies</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,firebase,git,github,vscode">
+  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,firebase,github,vscode">
 </div>
 
 <h2>My Projects</h2>
