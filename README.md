@@ -27,8 +27,8 @@
 <hr>
 
 <h2>Links:</h2><br>
-<h4><a href="https://www.reddit.com/user/ewewsheep/">Reddit</a></h4>h4><br>
-<h4><a href="https://www.roblox.com/users/1484257689/profile">Roblox</a>h4></a>
+<h4><a href="https://www.reddit.com/user/ewewsheep/">Reddit</a></h4><br>
+<h4><a href="https://www.roblox.com/users/1484257689/profile">Roblox</h4></a>
 
 <hr>
 
