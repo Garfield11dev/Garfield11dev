@@ -26,3 +26,9 @@
 <hr>
 <h2>Other stuff:</h2><br>
 <span>nothing here yet???</span>
+
+<hr>
+
+<h2>Links:</h2><br>
+<a href="https://www.reddit.com/user/ewewsheep/">Reddit</a><br>
+<a href="https://www.roblox.com/users/1484257689/profile">Roblox</a>
