@@ -18,12 +18,6 @@
   <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,firebase,git,github,vscode">
 </div>
 
-<hr>
-<h2>My groups:</h2><br>
-<a href="https://cap11.co.uk/agency.html">cap11 agency</a><br>
-<a href="https://cap11.co.uk/Anchor.html">Anchor gaming group</a>
-<hr>
-
 <h2>My Projects</h2>
 
 <h3>CAP11</h3>
