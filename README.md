@@ -34,3 +34,6 @@
 
 <h2>Other stuff:</h2><br>
 <span>nothing here yet???</span>
+
+<h2>Goofy images Ü</h2><br>
+<img width="100" src="https://tse2.mm.bing.net/th/id/OIP.APk4NZs6D0OSDmPxOuVnqQHaJ4"/>
