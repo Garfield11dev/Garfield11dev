@@ -36,4 +36,4 @@
 <span>nothing here yet???</span>
 
 <h2>Goofy images Ü</h2><br>
-<img width="100" src="https://tse2.mm.bing.net/th/id/OIP.APk4NZs6D0OSDmPxOuVnqQHaJ4"/>
+<img width="100" src="https://ih1.redbubble.net/image.871696690.3065/bg,f8f8f8-flat,750x,075,f-pad,750x1000,f8f8f8.jpg"/>
