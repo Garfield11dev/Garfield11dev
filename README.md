@@ -23,5 +23,6 @@
 <h3>CAP11</h3>
 <p>A community-focused web platform built with JavaScript, Node.js and Firebase.</p>
 
-<h3>Desktop Portal (coming soon)</h3>
-<p>A desktop application designed to organise files, links and useful information.</p>
+<hr>
+<h2>Other stuff:</h2><br>
+<span>nothing here yet???</span>
