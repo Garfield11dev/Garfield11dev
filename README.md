@@ -18,17 +18,19 @@
   <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,firebase,github,vscode">
 </div>
 
-<h2>My Projects</h2>
+<hr>
 
+<h2>My Projects</h2>
 <h3>CAP11</h3>
 <p>A community-focused web platform built with JavaScript, Node.js and Firebase.</p>
 
 <hr>
-<h2>Other stuff:</h2><br>
-<span>nothing here yet???</span>
+
+<h2>Links:</h2><br>
+<a href="https://www.reddit.com/user/ewewsheep/"><h4>Reddit</h4></a><br>
+<a href="https://www.roblox.com/users/1484257689/profile"><h4>Roblox</h4></a>
 
 <hr>
 
-<h2>Links:</h2><br>
-<a href="https://www.reddit.com/user/ewewsheep/">Reddit</a><br>
-<a href="https://www.roblox.com/users/1484257689/profile">Roblox</a>
+<h2>Other stuff:</h2><br>
+<span>nothing here yet???</span>
