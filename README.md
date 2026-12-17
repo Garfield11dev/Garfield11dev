@@ -35,7 +35,7 @@
 <h2>Other stuff:</h2><br>
 <span>nothing here yet???</span>
 
-<h2>Goofy images Ü</h2><br>
+<h2>Goofy images</h2><br>
 <img width="100" src="https://ih1.redbubble.net/image.871696690.3065/bg,f8f8f8-flat,750x,075,f-pad,750x1000,f8f8f8.jpg"/>
 <img width="100" src="https://i.pinimg.com/736x/9d/8a/15/9d8a15b107c4241322ae587e6d08a645.jpg"/>
 <img width="100" src="https://i.redd.it/3uur0xc55rh51.jpg"/>
