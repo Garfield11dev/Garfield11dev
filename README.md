@@ -12,7 +12,7 @@
 
 <hr><br>
 
-<h2>Status: away (do not contact me at all)</h2>
+<h2 text-decoration="underline">Status: away (do not contact me at all)</h2>
   
 <hr><br>
   
