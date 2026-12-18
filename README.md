@@ -10,8 +10,12 @@
 
 </div>
 
-<hr>
+<hr><br>
 
+<h2>Status: away (do not contact me at all)</h2>
+  
+<hr><br>
+  
 <h2>Languages & Technologies</h2>
 
 <div align="center">
